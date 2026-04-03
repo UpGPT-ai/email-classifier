@@ -1,0 +1,36 @@
+{
+  "name": "@upgpt/email-classifier",
+  "version": "0.1.0",
+  "description": "Classify emails into 8 categories using heuristics (zero AI, zero network) or combine with any AI provider for 95%+ accuracy. Zero dependencies. Full TypeScript.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "LICENSE", "README.md"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "email",
+    "classifier",
+    "classification",
+    "gmail",
+    "newsletter",
+    "heuristic",
+    "ai",
+    "typescript"
+  ],
+  "author": "UpGPT <hello@upgpt.ai>",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/upgpt-ai/email-classifier"
+  },
+  "homepage": "https://upinbox.ai",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}

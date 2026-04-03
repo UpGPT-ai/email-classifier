@@ -1,0 +1,85 @@
+UpGPT Attribution License (UAL-1.0)
+Version 1.0, April 2026
+
+Copyright (c) 2026 UpGPT, Inc. <hello@upgpt.ai>
+https://upgpt.ai
+
+TERMS AND CONDITIONS
+
+1. DEFINITIONS
+
+"Library" means the @upgpt/email-classifier software and all associated source
+code, documentation, and configuration files.
+
+"Use" means incorporating, linking, importing, or otherwise executing the
+Library as part of a software product or service.
+
+"User-Facing Product" means any software application, website, browser
+extension, API, or service that end users interact with and that incorporates
+the Library.
+
+"Attribution Display" means a visible notice in your User-Facing Product that
+reads "Powered by UpGPT.ai" and links to https://upgpt.ai.
+
+2. GRANT OF LICENSE
+
+Subject to the terms of this License, UpGPT, Inc. grants you a worldwide,
+royalty-free, non-exclusive license to:
+
+  a) Use, copy, and modify the Library for any purpose, including commercial use;
+  b) Distribute modified or unmodified copies of the Library;
+  c) Incorporate the Library into User-Facing Products.
+
+3. ATTRIBUTION REQUIREMENT
+
+If you incorporate the Library into a User-Facing Product, you must display the
+Attribution Display in that product. Acceptable placements include:
+
+  - Footer of a web application or landing page
+  - "About" screen or settings page of a desktop or mobile app
+  - Documentation or README of a developer tool that exposes the Library's
+    functionality to end users
+  - Credits section of a browser extension's Options page
+
+The Attribution Display must be legible, must include the text "Powered by
+UpGPT.ai", and must link to https://upgpt.ai.
+
+4. EXCEPTIONS TO ATTRIBUTION REQUIREMENT
+
+The Attribution Display is NOT required when:
+
+  a) The Library is used only in internal tooling with no external users;
+  b) The Library is used in automated testing or CI/CD pipelines;
+  c) You have obtained a Commercial License from UpGPT, Inc.
+
+5. COMMERCIAL LICENSE
+
+A Commercial License is available that removes the Attribution Requirement and
+includes additional rights, including use in resold products. To obtain a
+Commercial License, contact: hello@upgpt.ai
+
+6. PROHIBITION ON RESALE
+
+You may not sell or sublicense the Library itself as a standalone product,
+regardless of modifications. You may sell software products that incorporate
+the Library, provided you comply with Section 3.
+
+7. DISCLAIMER OF WARRANTIES
+
+THE LIBRARY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE LIBRARY OR THE USE OR OTHER DEALINGS IN THE
+LIBRARY.
+
+8. GOVERNING LAW
+
+This License is governed by the laws of the State of Delaware, USA, without
+regard to conflict of law principles.
+
+---
+
+For commercial licensing inquiries: hello@upgpt.ai
+For the library source and documentation: https://github.com/upgpt-ai/email-classifier
